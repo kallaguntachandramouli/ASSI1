@@ -1,0 +1,10 @@
+package statement;
+
+public class Statement {
+	public static void main(String[] args) {
+		System.out.println("studentname:Mouli");
+		System.out.println("rollno:38");
+		System.out.println("subject:english");
+		System.out.println("totalmarks:500");
+	}
+}
